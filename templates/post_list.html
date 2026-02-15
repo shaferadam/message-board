@@ -1,0 +1,11 @@
+<!-- templates/post_list.html -->
+<h1>Message Board Homepage</h1>
+<ul>
+    {% for post in post_list %}
+
+    #changed posts to post_list which is the
+    #list returned by the PostList class
+
+    <li>{{ post.text }}</li>
+    {% endfor %}
+</ul>
